@@ -3,7 +3,7 @@ import React, { useState, useRef, useCallback, useMemo, useEffect } from 'react'
 const PALETTES = {
   gameboy: ['#0f380f', '#306230', '#8bac0f', '#9bbc0f'],
   bw: ['#000000', '#ffffff'],
-  grayscale4: ['#000000', '#555555', '#aaaaaa', '#ffffff'],
+  scale4: ['#000000', '#555555', '#aaaaaa', '#ffffff'],
   grayscale8: ['#000000', '#242424', '#484848', '#6d6d6d', '#919191', '#b6b6b6', '#dbdbdb', '#ffffff'],
   retro: ['#000000', '#5f574f', '#c2c3c7', '#fff1e8'],
   cyberpunk: ['#08141e', '#0f2a3f', '#20a4f3', '#1cd7ec'],
@@ -653,7 +653,7 @@ function App() {
     <div className="min-h-screen bg-black text-white p-4">
       <div className="max-w-[1920px] mx-auto">
         <header className="text-center mb-4 animate-[fadeIn_0.8s_ease-in-out]">
-          <h1 className="text-4xl font-bold text-white transition-all duration-300 hover:scale-105 hover:tracking-wider">GLYPHX</h1>
+          <h1 className="text-8xl font-bold text-white transition-all duration-300 hover:scale-105 hover:tracking-wider">GLYPHX</h1>
         </header>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
